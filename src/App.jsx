@@ -10,9 +10,9 @@ import Footer from "./components/footer";
 
 function App() {
   const navItems = [
-    {name: "Home", link: "wholecard"},
+    {name: "Home", link: "#Home"},
     {name: "About", link: "#"},
-    {name: "Project", link: "#"},
+    {name: "Post", link: "#link-tothis"},
     {name: "Contact", link: "#"},
   ]
 
@@ -32,8 +32,8 @@ function App() {
 
 
     {/* Cards Section start here */}
-    <div className="wholecard">
-      <h1 className="projectheading">Projects </h1>
+    <div id="link-tothis" className="wholecard">
+      <h1 className="projectheading">POST'S </h1>
       <p className="propara">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, sequi!</p>
       <div className="container">
         <Cards image={"https://plus.unsplash.com/premium_photo-1712175879037-86f0007dc7dd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Z2xvYmV8ZW58MHx8MHx8fDA%3D"} 
